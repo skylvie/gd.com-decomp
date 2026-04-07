@@ -1,4 +1,4 @@
-import { _0x4491 } from "./encStrs.js";
+import { _0x4491 } from "../src/encStrs.js";
 
 function decryptAll() {
     const arr = _0x4491();

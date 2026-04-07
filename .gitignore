@@ -1,0 +1,6 @@
+src/index-game.js
+src/out_raw.js
+src/.out.js.bk
+data/*
+.DS_Store
+node_modules/
