@@ -9,7 +9,7 @@ const traverse = _traverse.default;
 const generate = _generate.default;
 
 const TARGET = "decryptInteger";
-const filePath = process.argv[2] ?? "out.js";
+const filePath = process.argv[2] ?? "../src/out.js";
 
 console.log(`Reading ${filePath}…`);
 

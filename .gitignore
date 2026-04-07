@@ -4,3 +4,4 @@ src/.out.js.bk
 data/*
 .DS_Store
 node_modules/
+src/1.txt
